@@ -1,2 +1,3 @@
 Welcome to the bichon wiki!
-[Configuration-Reference](/wiki/Configuration-Reference)
+
+[Configuration-Reference](https://github.com/rustmailer/bichon/wiki/Configuration-Reference)
