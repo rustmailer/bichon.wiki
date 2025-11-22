@@ -1,5 +1,8 @@
 Welcome to the bichon wiki!
 
-[Configuration-Reference](https://github.com/rustmailer/bichon/wiki/Configuration-Reference)
 
-[How to Select Folders to Sync](https://github.com/rustmailer/bichon/wiki/How-to-Select-Folders-to-Sync)
+# 📄 Documentation
+
+➡️ All documentation is available in the **right-hand sidebar**.
+
+> Click the links in the sidebar to explore configuration, usage, and more.
