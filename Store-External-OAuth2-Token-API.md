@@ -1,5 +1,3 @@
-# Store External OAuth2 Token API
-
 Bichon provides an endpoint that allows external systems to supply
 OAuth2 tokens for a specific account. This is useful when OAuth2
 authentication is handled outside Bichon, or when you want Bichon to
