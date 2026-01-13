@@ -141,7 +141,7 @@ After launching:
 
 ## 7. Import Modes
 
-Currently, bichonctl supports **three import modes**.
+bichonctl supports various email archival formats to accommodate different migration scenarios.
 
 ---
 
@@ -198,6 +198,25 @@ bichonctl:
 * Detects the Thunderbird directory structure automatically
 * Preserves the folder hierarchy
 * Imports each mailbox into the matching folder in Bichon
+
+---
+
+### 7.4 Importing a Single PST File
+
+This mode is designed for **Outlook Personal Storage Table (.pst)** files.
+
+#### Automatic Folder Mapping
+
+* **Hierarchy Preservation**: bichonctl automatically scans the internal PST directory tree.
+* **Seamless Sync**: It recreates your original Outlook folders (e.g., `Inbox/Archive/2025`) directly within the target NoSync account in Bichon.
+
+#### What is Imported?
+
+To ensure efficiency and compatibility, bichonctl extracts only the essential components of each message:
+
+* **Core Metadata**: Standard headers including Subject, Date, Message-ID, In_Reply_To, References, From, To, CC, and BCC.
+* **Content**: Both **Plain Text** and **HTML** versions of the message body.
+* **Attachments**: All files and **inline images** embedded within the email are fully preserved.
 
 ---
 
