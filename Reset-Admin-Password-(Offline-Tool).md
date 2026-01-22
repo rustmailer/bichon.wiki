@@ -1,8 +1,8 @@
 This guide explains how to reset the **admin login password** for Bichon.
 
-⚠️ **This recovery tool is NOT included in the Docker image.**
-It is distributed **together with `bichonctl` inside the official release archive**,
-and must be executed manually on the host system.
+> ⚠️ **Available starting from Bichon version 0.3.4**
+> This recovery tool is **NOT included in the Docker image**.
+> It is distributed together with `bichonctl` inside the official release archive and must be executed manually on the host system.
 
 You can download it from the **GitHub Releases** page.
 
