@@ -89,7 +89,11 @@ bichonctl is a **command‑line application**.
 * Use a terminal
 * Ensure the file is executable
 
----
+>**Running on macOS**
+>
+>Note that the binary is not notarized, so if you download the release via browser, you won't be able to open it. Alternatively, you can remove the quarantine flag with:
+>
+>`xattr -d com.apple.quarantine /path/to/bichonctl`
 
 ## 5. Configuration File
 
