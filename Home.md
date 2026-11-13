@@ -1,8 +1,13 @@
-Welcome to the bichon wiki!
+# Bichon Documentation
 
+This wiki has been retired.
 
-# 📄 Documentation
+All documentation now lives at:
 
-➡️ All documentation is available in the **right-hand sidebar**.
+➡️ https://bichon.rustmailer.com/docs
 
-> Click the links in the sidebar to explore configuration, usage, and more.
+- Getting started · Accounts · Search · Backup
+- Configuration reference · API reference
+- Migration & upgrade guides
+
+Old wiki pages: the current version of each topic is on the documentation site above.
